@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2026-12-10T01:46:46.225237400Z</date>
+  <millis>1796867206225</millis>
+  <nanos>237400</nanos>
+  <sequence>0</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>CONFIG</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>configurarLogger</method>
+  <thread>3</thread>
+  <message>Handlers configurados -&gt; Consola: INFO, procesador.log: ALL (texto), Logging.xml: FINE (XML)</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.254925800Z</date>
+  <millis>1796867206254</millis>
+  <nanos>925800</nanos>
+  <sequence>1</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>INFO</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>Inicio de la aplicación</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.254925800Z</date>
+  <millis>1796867206254</millis>
+  <nanos>925800</nanos>
+  <sequence>2</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>CONFIG</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>Archivo configurado: calificaciones.txt</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.256957700Z</date>
+  <millis>1796867206256</millis>
+  <nanos>957700</nanos>
+  <sequence>3</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>FINE</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>procesarArchivo</method>
+  <thread>3</thread>
+  <message>Archivo abierto correctamente: calificaciones.txt</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.260680400Z</date>
+  <millis>1796867206260</millis>
+  <nanos>680400</nanos>
+  <sequence>5</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>FINE</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>procesarArchivo</method>
+  <thread>3</thread>
+  <message>Calificación válida en línea 1: 85</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.264927500Z</date>
+  <millis>1796867206264</millis>
+  <nanos>927500</nanos>
+  <sequence>8</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>FINE</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>procesarArchivo</method>
+  <thread>3</thread>
+  <message>Calificación válida en línea 2: 92</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.265979600Z</date>
+  <millis>1796867206265</millis>
+  <nanos>979600</nanos>
+  <sequence>11</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>FINE</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>procesarArchivo</method>
+  <thread>3</thread>
+  <message>Calificación válida en línea 3: 100</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.266494500Z</date>
+  <millis>1796867206266</millis>
+  <nanos>494500</nanos>
+  <sequence>14</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>WARNING</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>procesarArchivo</method>
+  <thread>3</thread>
+  <message>Valor fuera de rango en línea 4: -5</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.267039400Z</date>
+  <millis>1796867206267</millis>
+  <nanos>39400</nanos>
+  <sequence>16</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>WARNING</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>procesarArchivo</method>
+  <thread>3</thread>
+  <message>Dato no numérico en línea 5: abc</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.268236300Z</date>
+  <millis>1796867206268</millis>
+  <nanos>236300</nanos>
+  <sequence>18</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>FINE</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>procesarArchivo</method>
+  <thread>3</thread>
+  <message>Calificación válida en línea 6: 78</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.269289800Z</date>
+  <millis>1796867206269</millis>
+  <nanos>289800</nanos>
+  <sequence>21</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>WARNING</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>procesarArchivo</method>
+  <thread>3</thread>
+  <message>Valor fuera de rango en línea 7: 120</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.269821200Z</date>
+  <millis>1796867206269</millis>
+  <nanos>821200</nanos>
+  <sequence>23</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>FINE</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>procesarArchivo</method>
+  <thread>3</thread>
+  <message>Calificación válida en línea 8: 0</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.270350Z</date>
+  <millis>1796867206270</millis>
+  <nanos>350000</nanos>
+  <sequence>26</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>FINE</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>procesarArchivo</method>
+  <thread>3</thread>
+  <message>Calificación válida en línea 9: 95</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.270867700Z</date>
+  <millis>1796867206270</millis>
+  <nanos>867700</nanos>
+  <sequence>29</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>WARNING</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>procesarArchivo</method>
+  <thread>3</thread>
+  <message>Dato no numérico en línea 10: N/A</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.272539100Z</date>
+  <millis>1796867206272</millis>
+  <nanos>539100</nanos>
+  <sequence>30</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>INFO</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>procesarArchivo</method>
+  <thread>3</thread>
+  <message>Número total de registros procesados: 10</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.273068100Z</date>
+  <millis>1796867206273</millis>
+  <nanos>68100</nanos>
+  <sequence>31</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>INFO</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>procesarArchivo</method>
+  <thread>3</thread>
+  <message>Número de registros válidos: 6</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.273604300Z</date>
+  <millis>1796867206273</millis>
+  <nanos>604300</nanos>
+  <sequence>32</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>INFO</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>procesarArchivo</method>
+  <thread>3</thread>
+  <message>Número de registros inválidos: 4</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.275193200Z</date>
+  <millis>1796867206275</millis>
+  <nanos>193200</nanos>
+  <sequence>33</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>INFO</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>procesarArchivo</method>
+  <thread>3</thread>
+  <message>Promedio calculado: 75.0</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.275717800Z</date>
+  <millis>1796867206275</millis>
+  <nanos>717800</nanos>
+  <sequence>34</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>INFO</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>procesarArchivo</method>
+  <thread>3</thread>
+  <message>Fin del procesamiento del archivo: calificaciones.txt</message>
+</record>
+<record>
+  <date>2026-12-10T01:46:46.275717800Z</date>
+  <millis>1796867206275</millis>
+  <nanos>717800</nanos>
+  <sequence>35</sequence>
+  <logger>mx.unison.ProcesadorCalificaciones</logger>
+  <level>INFO</level>
+  <class>mx.unison.ProcesadorCalificaciones</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>Fin de la aplicación</message>
+</record>
+</log>

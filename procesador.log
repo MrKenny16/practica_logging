@@ -1,0 +1,72 @@
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones configurarLogger
+CONFIGURAR: Handlers configurados -> Consola: INFO, procesador.log: ALL (texto), Logging.xml: FINE (XML)
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones main
+INFORMACIÓN: Inicio de la aplicación
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones main
+CONFIGURAR: Archivo configurado: calificaciones.txt
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+DETALLADO: Archivo abierto correctamente: calificaciones.txt
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+MUY DETALLADO: Procesando línea 1: 85
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+DETALLADO: Calificación válida en línea 1: 85
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+MÁS DETALLADO: Estado acumulado -> suma=85.0, válidos=1, inválidos=0
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+MUY DETALLADO: Procesando línea 2: 92
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+DETALLADO: Calificación válida en línea 2: 92
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+MÁS DETALLADO: Estado acumulado -> suma=177.0, válidos=2, inválidos=0
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+MUY DETALLADO: Procesando línea 3: 100
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+DETALLADO: Calificación válida en línea 3: 100
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+MÁS DETALLADO: Estado acumulado -> suma=277.0, válidos=3, inválidos=0
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+MUY DETALLADO: Procesando línea 4: -5
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+ADVERTENCIA: Valor fuera de rango en línea 4: -5
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+MUY DETALLADO: Procesando línea 5: abc
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+ADVERTENCIA: Dato no numérico en línea 5: abc
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+MUY DETALLADO: Procesando línea 6: 78
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+DETALLADO: Calificación válida en línea 6: 78
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+MÁS DETALLADO: Estado acumulado -> suma=355.0, válidos=4, inválidos=2
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+MUY DETALLADO: Procesando línea 7: 120
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+ADVERTENCIA: Valor fuera de rango en línea 7: 120
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+MUY DETALLADO: Procesando línea 8: 0
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+DETALLADO: Calificación válida en línea 8: 0
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+MÁS DETALLADO: Estado acumulado -> suma=355.0, válidos=5, inválidos=3
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+MUY DETALLADO: Procesando línea 9: 95
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+DETALLADO: Calificación válida en línea 9: 95
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+MÁS DETALLADO: Estado acumulado -> suma=450.0, válidos=6, inválidos=3
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+MUY DETALLADO: Procesando línea 10: N/A
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+ADVERTENCIA: Dato no numérico en línea 10: N/A
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+INFORMACIÓN: Número total de registros procesados: 10
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+INFORMACIÓN: Número de registros válidos: 6
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+INFORMACIÓN: Número de registros inválidos: 4
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+INFORMACIÓN: Promedio calculado: 75.0
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones procesarArchivo
+INFORMACIÓN: Fin del procesamiento del archivo: calificaciones.txt
+dic 09, 2026 6:46:46 P. M. mx.unison.ProcesadorCalificaciones main
+INFORMACIÓN: Fin de la aplicación

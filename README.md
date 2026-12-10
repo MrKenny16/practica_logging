@@ -1,6 +1,6 @@
-NOMBRE: [Tu Nombre]
+NOMBRE: Kennay Alberto Montijo Garcia
 
-EXPEDIENTE: [Tu Expediente]
+EXPEDIENTE: 225203803
 
 # Práctica guiada: Logging en Java con `java.util.logging`
 
@@ -131,11 +131,16 @@ LOG.info(
 
 Responder:
 
-1. ¿Qué información adicional muestra el mensaje del Logger?
-2. ¿Aparece la fecha/hora?
-3. ¿Aparece el nombre de la clase?
-4. ¿Aparece el nivel del mensaje?
-5. ¿Cuál de los dos mecanismos proporciona más información para diagnosticar un problema?
+1. **¿Qué información adicional muestra el mensaje del Logger?**
+   Además del texto del mensaje, incluye la marca temporal (fecha y hora), el nombre completo de la clase, el nombre del método desde el cual se registró el evento y el nivel de severidad del mensaje.
+2. **¿Aparece la fecha/hora?**
+   Sí, muestra la fecha y hora exacta en que se generó el registro (por ejemplo, `dic 09, 2026 6:46:46 P. M.`).
+3. **¿Aparece el nombre de la clase?**
+   Sí, aparece el nombre completamente calificado de la clase (`mx.unison.ProcesadorCalificaciones`) seguido del método (`main`, `procesarArchivo`, etc.).
+4. **¿Aparece el nivel del mensaje?**
+   Sí, aparece el nivel del mensaje antes del texto (por ejemplo, `INFORMACIÓN` / `INFO`, `ADVERTENCIA` / `WARNING`, `GRAVE` / `SEVERE`).
+5. **¿Cuál de los dos mecanismos proporciona más información para diagnosticar un problema?**
+   `Logger`, porque ofrece contexto estructurado (cuándo ocurrió, dónde ocurrió, qué tan grave fue y qué traza de excepción produjo), permite filtrar mensajes por severidad y enviarlos a múltiples destinos (consola, archivo de texto o XML) sin modificar las llamadas de diagnóstico.
 
 
 ## Parte II. Niveles de logging
@@ -212,13 +217,13 @@ En la siguiente tabla, signar un nivel apropiado a cada situación.
 
 | Situación | Nivel propuesto |
 |---|---|
-| La aplicación inicia correctamente | |
-| No existe el archivo solicitado | |
-| Se procesaron 250 registros | |
-| Se encontró una calificación inválida | |
-| Se cargó `application.properties` | |
-| Se desea conocer el valor de una variable durante depuración | |
-| La aplicación no puede continuar | |
+| La aplicación inicia correctamente | `INFO` |
+| No existe el archivo solicitado | `SEVERE` |
+| Se procesaron 250 registros | `INFO` |
+| Se encontró una calificación inválida | `WARNING` |
+| Se cargó `application.properties` | `CONFIG` |
+| Se desea conocer el valor de una variable durante depuración | `FINEST` (o `FINE` / `FINER`) |
+| La aplicación no puede continuar | `SEVERE` |
 
 
 
@@ -411,15 +416,15 @@ LOG.setLevel(Level.FINE);
 LOG.setLevel(Level.ALL);
 ```
 
-Completar la siguiente tabla indicando que mensajes se muestran en cada configuración:
+Completar la siguiente tabla indicando que mensajes se muestran en cada configuración (asumiendo que el `Handler` tiene un nivel igual o más permisivo que el `Logger`, por ejemplo `Level.ALL`):
 
 | Configuración | SEVERE | WARNING | INFO | FINE |
 |---|---|---|---|---|
-| `SEVERE` | | | | |
-| `WARNING` | | | | |
-| `INFO` | | | | |
-| `FINE` | | | | |
-| `ALL` | | | | |
+| `SEVERE` | Sí | No | No | No |
+| `WARNING` | Sí | Sí | No | No |
+| `INFO` | Sí | Sí | Sí | No |
+| `FINE` | Sí | Sí | Sí | Sí |
+| `ALL` | Sí | Sí | Sí | Sí |
 
 
 
@@ -522,6 +527,10 @@ LOG.log(
 );
 ```
 
+**Diferencia:**
+- `LOG.severe(e.getMessage())` únicamente registra la cadena devuelta por `e.getMessage()` (la cual incluso puede ser `null`), omitiendo el tipo de excepción y la pila de llamadas (*stack trace*).
+- `LOG.log(Level.SEVERE, "Error al leer archivo", e)` registra un mensaje descriptivo con contexto y adjunta el objeto `Throwable`, lo que permite imprimir el tipo exacto de excepción (por ejemplo, `java.io.FileNotFoundException`) y el *stack trace* completo para ubicar la línea exacta del fallo.
+
 
 ## Parte VII. Registrar mensajes en un archivo
 
@@ -605,15 +614,15 @@ El archivo tendrá una estructura similar a:
 </log>
 ```
 
-Identificar:
+Identificar (tomando como referencia el archivo `Logging.xml` generado):
 
-1. Fecha.
-2. Logger.
-3. Nivel.
-4. Clase.
-5. Método.
-6. Hilo.
-7. Mensaje.
+1. **Fecha:** etiqueta `<date>` (formato ISO-8601, p. ej. `2026-12-10T01:46:46.254925800Z`), acompañada de `<millis>` y `<nanos>`.
+2. **Logger:** etiqueta `<logger>` (`mx.unison.ProcesadorCalificaciones`).
+3. **Nivel:** etiqueta `<level>` (`CONFIG`, `INFO`, `FINE`, `WARNING`, `SEVERE`).
+4. **Clase:** etiqueta `<class>` (`mx.unison.ProcesadorCalificaciones`).
+5. **Método:** etiqueta `<method>` (`configurarLogger`, `main`, `procesarArchivo`).
+6. **Hilo:** etiqueta `<thread>` (identificador numérico del hilo de ejecución, p. ej. `3`).
+7. **Mensaje:** etiqueta `<message>` (descripción del evento registrado, p. ej. `Inicio de la aplicación`).
 
 
 ## Parte VIII. Log en texto plano
@@ -657,11 +666,11 @@ aplicacion.log
 
 | Característica | XML | Texto |
 |---|----|---|
-| Fácil de leer por una persona | | |
-| Fácil de procesar automáticamente | | |
-| Estructura explícita | | |
-| Tamaño más compacto | | |
-| Adecuado para inspección rápida | | |
+| Fácil de leer por una persona | No | Sí |
+| Fácil de procesar automáticamente | Sí | No |
+| Estructura explícita | Sí | No |
+| Tamaño más compacto | No | Sí |
+| Adecuado para inspección rápida | No | Sí |
 
 
 
@@ -984,10 +993,17 @@ public class ProcesadorCalificaciones {
 El estudiante deberá entregar:
 - Repositorio en GitHub
 - `ProcesadorCalificaciones.java`.
-- Archivo de datos utilizado.
-- `procesador.log`.
+- Archivo de datos utilizado (`calificaciones.txt`).
+- `procesador.log` (y `Logging.xml` como evidencia en formato XML).
 - Tabla de niveles completada.
 - Respuestas a la actividad de diagnóstico.
 - Breve explicación de la diferencia entre `Logger`, `Handler`, `Level` y `Formatter`.
+
+## 29. Diferencia entre `Logger`, `Handler`, `Level` y `Formatter`
+
+- **`Logger`:** Es el punto de entrada desde el código de la aplicación. Recibe las solicitudes de registro (mensajes y excepciones), crea objetos `LogRecord`, aplica un primer filtro según su nivel configurado y los envía a los `Handler` asociados.
+- **`Level`:** Representa la importancia o severidad de cada registro (`SEVERE`, `WARNING`, `INFO`, `CONFIG`, `FINE`, `FINER`, `FINEST`, además de `ALL` y `OFF`). Sirve tanto para clasificar los mensajes como para filtrar qué registros deben procesarse tanto en el `Logger` como en cada `Handler`.
+- **`Handler`:** Es el componente encargado de publicar los registros hacia un destino específico, como la consola (`ConsoleHandler`), un archivo en disco (`FileHandler`) o un socket de red (`SocketHandler`). Cada `Handler` puede tener su propio nivel de filtrado y su propio `Formatter`.
+- **`Formatter`:** Define la representación visual o estructural de cada `LogRecord` antes de escribirlo en el destino del `Handler`. Por ejemplo, `SimpleFormatter` produce texto plano legible para humanos (`procesador.log`) y `XMLFormatter` genera registros estructurados en XML (`Logging.xml`).
 
 
